@@ -1,3 +1,5 @@
+
+export const dynamic = "force-dynamic";
 import { prisma } from "@/lib/prisma";
 import { deleteProduct, createOrder } from "@/app/actions/storeActions";
 import Link from "next/link";
@@ -5,6 +7,7 @@ import { Search, Trash2, ShoppingCart, Eye, Tag } from "lucide-react";
 
 export default async function HomePage({
   searchParams,
+  
 }: {
   searchParams: Promise<{ q?: string; cat?: string }>;
 }) {

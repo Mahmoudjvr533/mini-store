@@ -1,3 +1,4 @@
+ export const dynamic = "force-dynamic";
 import { prisma } from "@/lib/prisma";
 import { createOrder, updateProductPrice } from "@/app/actions/storeActions";
 import { notFound } from "next/navigation";
