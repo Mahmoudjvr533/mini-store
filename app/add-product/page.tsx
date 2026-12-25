@@ -1,6 +1,4 @@
-export const dynamic = "force-dynamic";
 import { addProduct } from "@/app/actions/storeActions";
-
 import { getSession } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import { PlusCircle } from "lucide-react";
